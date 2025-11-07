@@ -288,11 +288,12 @@ int main(int argc, char const *argv[]){
 	struct timespec _eventCheckTime;
 	_eventCheckTime.tv_sec=0;
 	_eventCheckTime.tv_nsec = EVENTPOLLTIME*1000000L;
-
+	SDL_SetHint(SDL_HINT_VIDEO_X11_NET_WM_BYPASS_COMPOSITOR, BYPASSCOMPOSITORENABLED);
 	SDL_Window* mainWindow;
 	SDL_Init(SDL_INIT_VIDEO);
 	IMG_Init( IMG_INIT_PNG );
 	IMG_Init( IMG_INIT_JPG );
+
 	mainWindow = SDL_CreateWindow(WINDOWTITLE,SDL_WINDOWPOS_UNDEFINED,SDL_WINDOWPOS_UNDEFINED,640,480,SDL_WINDOW_RESIZABLE | SDL_WINDOW_SHOWN );
 	if (!mainWindow){
 		fprintf(stderr,"SDL_CreateWindow failed\n");
