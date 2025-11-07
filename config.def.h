@@ -63,3 +63,5 @@ char* const loadableExtensions[NUMEXTENSIONS] = {
 #define STRIPCUE 1
 // Background/Border color
 #define BACKGROUNDCOLOR 0,0,0,255
+// Bypass X11 compositor
+#define BYPASSCOMPOSITORENABLED "0"
