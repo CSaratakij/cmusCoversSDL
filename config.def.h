@@ -65,3 +65,5 @@ char* const loadableExtensions[NUMEXTENSIONS] = {
 #define BACKGROUNDCOLOR 0,0,0,255
 // Bypass X11 compositor
 #define BYPASSCOMPOSITORENABLED "0"
+// Window Opacity
+#define WINDOWOPACITY 1.0

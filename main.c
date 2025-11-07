@@ -304,6 +304,8 @@ int main(int argc, char const *argv[]){
 		fprintf(stderr,"SDL_CreateRenderer failed.\n");
 		return 1;
 	}
+	// Window Opacity (Hacks)
+	SDL_SetWindowOpacity(mainWindow, WINDOWOPACITY);
 	unsigned int lastRefresh=0;
 	char* _currentFilename=NULL;
 	SDL_Texture* _currentImage=NULL;
